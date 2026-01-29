@@ -1,0 +1,11 @@
+Package: com.cheongyang.youtubeviewer
+Name: YoutubeViewer
+Version: 1.0
+Architecture: iphoneos-arm
+Description: YouTube viewer for iOS 3.x with proxy server support
+Maintainer: Cheongyang <cheongyang@example.com>
+Author: Cheongyang <cheongyang@example.com>
+Section: Multimedia
+Filename: debs/Youtube313.deb
+Size: 39940
+MD5sum: c889bf1b80e5f860290adfd3cfcb4684
